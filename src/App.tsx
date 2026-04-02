@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { AnimatePresence, motion } from "framer-motion"
+import { motion } from "framer-motion"
 import HeaderCM from "./components/header/header"
 import ContatoModal from "./components/modal/modalService/ContatoModal"
 import AboutCM from "./sections/about/about"
