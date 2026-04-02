@@ -8,7 +8,11 @@ const sectionMotion = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.7 } },
 }
 
-export default function HeroCM(){
+type HeroProps = {
+  open: () => void;
+}
+
+export default function HeroCM({open}: HeroProps){
     return(
       <motion.div
         initial="hidden"
@@ -29,7 +33,7 @@ export default function HeroCM(){
                             aprender com significado.
                         </span>
                         <div className="buttons">   
-                            <a className="button-agendar" href="#"><img src={agendarLogo} alt="" />Agendar Atendimento</a>
+                            <a onClick={open} className="button-agendar" href="#"><img src={agendarLogo} alt="" />Agendar Atendimento</a>
                             <a className="button-metodo" href="#">Conheça nossos métodos</a>
                         </div>
                     </div>

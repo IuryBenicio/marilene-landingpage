@@ -42,7 +42,7 @@ function App() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       style={{ willChange: "opacity, transform" }}
     >
-      <HeroCM />
+      <HeroCM open={toggleModal} />
       <AboutCM />
       <AtuacaoCM />
       <ServicosCM />
